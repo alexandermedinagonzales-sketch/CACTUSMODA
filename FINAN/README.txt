@@ -1,0 +1,2 @@
+CACTUS MODA 3.9 PWA
+Sube todos los archivos a la raíz del repositorio. Settings > Pages > Deploy from a branch > main > / (root) > Save. Abre el enlace HTTPS en Chrome Android y elige Instalar aplicación. Exporta e importa tu respaldo desde la app anterior; no subas datos privados al repositorio. La cámara requiere permiso y soporte de BarcodeDetector Code 39. El modo offline requiere una primera visita conectada.
